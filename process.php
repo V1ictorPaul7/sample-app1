@@ -13,5 +13,6 @@ echo "<h2>Submitted Details</h2>";
 echo "Name: " . $name . "<br>";
 echo "Email: " . $email . "<br>";
 echo "Age: " . $age . "<br>";
+echo "Welcome";
 
 ?>
